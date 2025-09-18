@@ -1,0 +1,134 @@
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+  body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(#ad5389,
+                    #3c1053);
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .todo-container {
+            background: linear-gradient(#42275a, #734b6d);
+            padding: 20px;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #2b124b;
+        }
+
+        .input-box {
+            display: flex;
+            margin-bottom: 15px;
+            gap: 5px;
+        }
+
+        .input-box input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            outline: none;
+        }
+
+        .input-box button {
+            padding: 10px 15px;
+            border: none;
+            background: #5e238e;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .input-box button:hover {
+            background: #46176d;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        ul li {
+            padding: 10px;
+            margin-bottom: 8px;
+            background: linear-gradient(#7a49a5,
+                    #8e5585);
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+            flex-wrap: wrap;
+        }
+
+        ul li.completed span {
+            text-decoration: line-through;
+            color: #555;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 5px;
+            margin-top: 5px;
+        }
+
+        .edit-btn,
+        .delete-btn {
+            border: none;
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .edit-btn {
+            background: rgb(191, 71, 187);
+        }
+
+        .edit-btn:hover {
+            background:#ad5389;
+        }
+
+        .delete-btn {
+            background: #98468c;
+        }
+
+        .delete-btn:hover {
+            background: #8d4782;
+        }
+
+        /* 📱 Responsiveness */
+        @media (max-width: 480px) {
+            .input-box {
+                flex-direction: column;
+            }
+
+            .input-box input,
+            .input-box button {
+                width: 100%;
+                border-radius: 8px;
+            }
+
+            .btn-group {
+                width: 100%;
+                justify-content: flex-end;
+            }
+        }
